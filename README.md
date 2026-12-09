@@ -4,22 +4,23 @@ I build web apps and interactive experiences, from 3D in the browser to AI exper
 
 ---
 
-### ⭐ Featured project: [Aurelia Lions FC](https://github.com/ArzHazima/aurelia-lions-fc)
+### ⭐ Featured project: [Hack Chip Lab](https://github.com/ArzHazima/hack-chip-lab)
 
-A football club website with an interactive **3D stadium**: explore 33,400 seats, zoom into a section, pick a seat and see the view from it before you book.
+A visual simulator for **Nand2Tetris** chips: drag gates onto a canvas, wire them together and check your chip against the exercise's own test files, with a ✅ / ❌ for every row. Covers hardware projects 1, 2, 3 and 5 (up to a working CPU and Computer), with example chips and ready-made solutions to try.
 
-<a href="https://arzhazima.github.io/aurelia-lions-fc/#/stadium/match-1">
-  <img src="https://raw.githubusercontent.com/ArzHazima/aurelia-lions-fc/main/docs/screenshots/stadium-seat.jpg" alt="View from a seat in the Aurelia Park 3D stadium" width="720" />
+<a href="https://arzhazima.github.io/hack-chip-lab/">
+  <img src="https://raw.githubusercontent.com/ArzHazima/hack-chip-lab/main/docs/screenshot.png" alt="Hack Chip Lab: a Pick4of16 chip wired on the canvas with all test rows passing" width="720" />
 </a>
 
-**[▶ Live Demo](https://arzhazima.github.io/aurelia-lions-fc/)** · [Source code](https://github.com/ArzHazima/aurelia-lions-fc)
+**[▶ Live Demo](https://arzhazima.github.io/hack-chip-lab/)** · [Source code](https://github.com/ArzHazima/hack-chip-lab)
 
-`Three.js` `WebGL` `JavaScript` `Vite` `GitHub Actions`
+`TypeScript` `React` `React Flow` `Vite` `Vitest` `GitHub Actions`
 
 ---
 
 ### Other projects
 
+- **[Aurelia Lions FC](https://github.com/ArzHazima/aurelia-lions-fc)**: football club site with a 3D stadium seat picker · [live](https://arzhazima.github.io/aurelia-lions-fc/)
 - **[studyflow](https://github.com/ArzHazima/studyflow)**: TypeScript web app · [live](https://studyflow-brown-sigma.vercel.app)
 - **[my-first-ai-agent](https://github.com/ArzHazima/my-first-ai-agent)**: Python AI experiments and agents
 
